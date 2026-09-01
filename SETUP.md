@@ -80,7 +80,7 @@ Once the required backend tools are installed:
 2. Configure compiler flags from the editor settings if required.
 3. Use the **Run** action.
 4. Dorpn Editor will compile the program using the selected backend and display the output in the integrated console.
-> **Note:** Dorpn compiles to **C** by default. No backend configurations needed. 
+> **Note:** Dorpn compiles to **C** by default. No flag configurations needed. 
 
 ## 7. Using the Terminal
 
