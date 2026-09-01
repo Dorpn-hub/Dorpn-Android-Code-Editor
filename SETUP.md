@@ -4,7 +4,8 @@ This guide explains how to set up Dorpn Editor and prepare the required tools fo
 
 ## 1. Install Dorpn Editor
 
-Download the latest Dorpn Editor APK from the repository's **Releases** section and install it on your Android device.
+- Download the Dorpn Editor APK from the repository's **Releases** section.
+- Then install it on your Android device.
 
 After installation, open Dorpn Editor.
 
@@ -12,9 +13,9 @@ After installation, open Dorpn Editor.
 
 Dorpn Editor includes an integrated Alpine Linux environment.
 
-Open the built-in terminal from the editor. This terminal is used to install and manage additional packages required by your development workflow.
+- Open the terminal from the editor.
+> This terminal is used to install and manage additional packages required by your development workflow.
 
-The Dorpn compiler and runtime files are already included with the editor, so they do not need to be installed separately.
 
 ## 3. Set Up the Default C Backend
 
@@ -22,13 +23,13 @@ The **C backend is the default backend for Dorpn**.
 
 Dorpn generates C code, which must then be compiled using Clang.
 
-Install Clang from the integrated terminal:
+- Install Clang from the integrated terminal:
 
 ```bash
 apk add clang
 ```
 
-After the installation completes, the C backend is ready to compile Dorpn programs.
+> After the installation completes, the C backend is ready to compile Dorpn programs.
 
 ### Verify Clang
 
@@ -44,7 +45,7 @@ If the command prints the installed Clang version, the toolchain is available.
 
 If you want to use Dorpn's JavaScript backend, Node.js and npm are required.
 
-Install both packages from the integrated terminal:
+- Install both packages from the terminal:
 
 ```bash
 apk add nodejs npm
@@ -57,11 +58,11 @@ node --version
 npm --version
 ```
 
-If both commands return version information, the JavaScript environment is ready.
+> If both commands return version information, the JavaScript environment is ready.
 
 ## 5. Create or Open a Dorpn File
 
-Create a new file with the `.dpn` extension or open an existing Dorpn source file.
+- Create a new file with the `.dpn` extension. 
 
 For example:
 
@@ -69,17 +70,17 @@ For example:
 hello.dpn
 ```
 
-Write your Dorpn program and save the file.
+- Write your Dorpn program and save the file.
 
 ## 6. Compile and Run
 
 Once the required backend tools are installed:
 
 1. Open your `.dpn` source file.
-2. Select or configure the required backend if necessary.
-3. Configure compiler flags from the editor settings if required.
-4. Use the **Run** action.
-5. Dorpn Editor will compile the program using the selected backend and display the output in the integrated console.
+2. Configure compiler flags from the editor settings if required.
+3. Use the **Run** action.
+4. Dorpn Editor will compile the program using the selected backend and display the output in the integrated console.
+> **Note:** Dorpn compiles to **C** by default. No backend configurations needed. 
 
 ## 7. Using the Terminal
 
