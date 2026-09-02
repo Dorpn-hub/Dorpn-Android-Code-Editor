@@ -1,5 +1,7 @@
 # Dorpn Editor
 
+<img width="1280" height="720" alt="Group (1)" src="https://github.com/user-attachments/assets/1efe195a-80a5-4c83-b80c-eeea250c05d4" />
+
 Dorpn Editor is a dedicated Android code editor and development environment for the [Dorpn](https://github.com/Dorpn-hub/Dorpn) programming language.
 
 It is designed to make Dorpn development practical on Android by bringing the editor, file management, Dorpn compiler, runtime files, and a Linux-based development environment together in one application.
